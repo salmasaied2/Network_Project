@@ -1,0 +1,67 @@
+model,experiment,train,test,auc,f1,tpr,fpr
+Logistic Regression,E1,NSL-KDD,NSL-KDD,0.817,0.783,0.685,0.085
+Logistic Regression,E1,UNSW-NB15,UNSW-NB15,0.916,0.76,0.738,0.114
+Logistic Regression,CIC,train 2017,2017,0.985,0.913,0.95,0.052
+Logistic Regression,CIC,train 2017,2018,0.611,0.295,0.209,0.159
+Logistic Regression,CIC,train 2017 + new threshold,2018,0.611,0.146,0.085,0.059
+Logistic Regression,CIC,train 2017 + 1% of 2018,2018,0.656,0.476,0.39,0.194
+Logistic Regression,CIC,train 2017 + 5% of 2018,2018,0.74,0.556,0.474,0.18
+Logistic Regression,CIC,train both,2017,0.958,0.82,0.766,0.04
+Logistic Regression,CIC,train both,2018,0.871,0.771,0.682,0.068
+Logistic Regression,CIC,train 2018,2018,0.92,0.832,0.758,0.049
+Logistic Regression,CIC,train 2018,2017,0.312,0.236,0.353,0.641
+Random Forest,E1,NSL-KDD,NSL-KDD,0.963,0.943,0.978,0.127
+Random Forest,E1,UNSW-NB15,UNSW-NB15,0.966,0.837,0.925,0.161
+Random Forest,CIC,train 2017,2017,1.0,0.939,1.0,0.05
+Random Forest,CIC,train 2017,2018,0.503,0.419,0.412,0.431
+Random Forest,CIC,train 2017 + new threshold,2018,0.503,0.208,0.123,0.048
+Random Forest,CIC,train 2017 + 1% of 2018,2018,0.901,0.747,0.935,0.442
+Random Forest,CIC,train 2017 + 5% of 2018,2018,0.934,0.773,0.954,0.4
+Random Forest,CIC,train both,2017,0.999,0.98,0.992,0.012
+Random Forest,CIC,train both,2018,0.959,0.865,0.856,0.096
+Random Forest,CIC,train 2018,2018,0.961,0.872,0.821,0.048
+Random Forest,CIC,train 2018,2017,0.62,0.259,0.205,0.147
+XGBoost,E1,NSL-KDD,NSL-KDD,0.964,0.905,0.893,0.107
+XGBoost,E1,UNSW-NB15,UNSW-NB15,0.965,0.831,0.925,0.17
+XGBoost,CIC,train 2017,2017,1.0,0.938,1.0,0.052
+XGBoost,CIC,train 2017,2018,0.633,0.504,0.367,0.069
+XGBoost,CIC,train 2017 + new threshold,2018,0.633,0.474,0.332,0.054
+XGBoost,CIC,train 2017 + 1% of 2018,2018,0.908,0.732,0.955,0.509
+XGBoost,CIC,train 2017 + 5% of 2018,2018,0.941,0.744,0.98,0.509
+XGBoost,CIC,train both,2017,1.0,0.991,0.998,0.006
+XGBoost,CIC,train both,2018,0.962,0.869,0.871,0.105
+XGBoost,CIC,train 2018,2018,0.964,0.877,0.827,0.045
+XGBoost,CIC,train 2018,2017,0.502,0.254,0.261,0.311
+MLP,E1,NSL-KDD,NSL-KDD,0.927,0.871,0.825,0.092
+MLP,E1,UNSW-NB15,UNSW-NB15,0.958,0.827,0.904,0.16
+MLP,CIC,train 2017,2017,0.999,0.934,0.994,0.052
+MLP,CIC,train 2017,2018,0.652,0.408,0.258,0.006
+MLP,CIC,train 2017 + new threshold,2018,0.652,0.516,0.37,0.052
+MLP,CIC,train 2017 + 1% of 2018,2018,0.873,0.747,0.878,0.367
+MLP,CIC,train 2017 + 5% of 2018,2018,0.925,0.759,0.948,0.428
+MLP,CIC,train both,2017,0.997,0.956,0.978,0.027
+MLP,CIC,train both,2018,0.95,0.859,0.828,0.078
+MLP,CIC,train 2018,2018,0.952,0.863,0.807,0.049
+MLP,CIC,train 2018,2017,0.569,0.418,0.482,0.322
+Autoencoder,E1,NSL-KDD,NSL-KDD,0.966,0.91,0.895,0.096
+Autoencoder,E1,UNSW-NB15,UNSW-NB15,0.84,0.689,0.617,0.097
+Autoencoder,CIC,train 2017,2017,0.917,0.674,0.576,0.053
+Autoencoder,CIC,train 2017,2018,0.325,0.31,0.314,0.554
+Autoencoder,CIC,train 2017 + new threshold,2018,0.325,0.007,0.004,0.056
+Autoencoder,CIC,train 2017 + 1% of 2018,2018,0.42,0.345,0.295,0.323
+Autoencoder,CIC,train 2017 + 5% of 2018,2018,0.504,0.367,0.272,0.162
+Autoencoder,CIC,train both,2017,0.898,0.612,0.51,0.061
+Autoencoder,CIC,train both,2018,0.756,0.117,0.065,0.042
+Autoencoder,CIC,train 2018,2018,0.794,0.133,0.076,0.048
+Autoencoder,CIC,train 2018,2017,0.66,0.446,0.65,0.497
+Hybrid-Max,E1,NSL-KDD,NSL-KDD,0.969,0.915,0.91,0.103
+Hybrid-Max,E1,UNSW-NB15,UNSW-NB15,0.967,0.835,0.925,0.163
+Hybrid-Max,CIC,train 2017,2017,1.0,0.937,1.0,0.053
+Hybrid-Max,CIC,train 2017,2018,0.604,0.589,0.587,0.316
+Hybrid-Max,CIC,train 2017 + new threshold,2018,0.604,0.444,0.305,0.052
+Hybrid-Max,CIC,train 2017 + 1% of 2018,2018,0.908,0.733,0.959,0.511
+Hybrid-Max,CIC,train 2017 + 5% of 2018,2018,0.941,0.748,0.98,0.498
+Hybrid-Max,CIC,train both,2017,0.999,0.959,0.996,0.032
+Hybrid-Max,CIC,train both,2018,0.957,0.864,0.833,0.075
+Hybrid-Max,CIC,train 2018,2018,0.912,0.826,0.745,0.047
+Hybrid-Max,CIC,train 2018,2017,0.646,0.482,0.916,0.738
